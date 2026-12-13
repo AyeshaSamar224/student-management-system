@@ -11,11 +11,9 @@ This C++ console project uses the topics covered in the supplied PF Lab lectures
 - Programming Fundamentals Lab, CS-111L, Fall 2026
 - Instructor: Mishal Fatima
 - Submission deadline: 14 December 2026
-- Degree/program: [Enter degree/program]
-- Group number: [Enter group number]
-- GitHub repository: [Insert actual accessible repository URL]
+- Degree/program: BSCYFS-F-26-B
+- Group number: 16
 
-Fill the three bracketed fields before submission. No repository URL or historical division of work has been invented.
 
 ## Files
 
