@@ -112,6 +112,3 @@ The focused development run passed 21 tests, and independent review passed 18 ch
 
 This version handles one operator and one local file. It has a 100-record capacity, one mark per student, linear search, no login/database/network/attendance system, and no deletion history or automatic backup. Proposed improvements include name search, sorting and multiple subjects. They have not been implemented.
 
-## Before submitting
-
-Enter the real program, group number and GitHub URL. Upload the source, data and README to the group's authorized repository and confirm the instructor can open it. Check actual individual contributions, compile on the demonstration laptop, and place the required report, presentation and source/data files in `PF_GroupXX_StudentManagementSystem.zip` with the assigned group number.
